@@ -48,10 +48,11 @@
 
       </a-marker>
 
-      <!-- Your custom marker -->
+     <!-- Your custom marker -->
       <a-marker type="pattern" url="assets/pattern-marker-2.patt">
         
-        <a-entity position="0 1.35 0"
+        <a-entity position="0 0.95 -0.95"
+                  scale="0.75 0.75 0.75"
                   animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
           <a-cylinder position="0 0 0" radius-top="0.32" radius-bottom="0.22" height="0.75" color="#5C2E14" opacity="0.92"></a-cylinder>
           <a-box position="-0.08 0.2 0.06" width="0.18" height="0.18" depth="0.18" rotation="20 35 10" color="#FFF5EB" opacity="0.85"></a-box>
@@ -61,8 +62,8 @@
         </a-entity>
 
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.45 0"
-                  animation__hop="property: position; from: 0 0.45 0; to: 0 0.75 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+        <a-entity position="0 0.45 0.2"
+                  animation__hop="property: position; from: 0 0.45 0.2; to: 0 0.75 0.2; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
