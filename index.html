@@ -12,33 +12,33 @@
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
         <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.1 0; dir: alternate; loop: true; dur: 1100; easing: easeInOutSine">
+                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.0 0; dir: alternate; loop: true; dur: 1100; easing: easeInOutSine">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
-            <a-plane position="0 0 -0.08" width="3.4" height="0.95" color="#FF671F"></a-plane>
-            <a-plane position="0 0 -0.06" width="3.25" height="0.8" color="#1A0B00" opacity="0.9"></a-plane>
+            <a-plane position="0 0 -0.08" width="2.1" height="1.15" color="#FF671F"></a-plane>
+            <a-plane position="0 0 -0.06" width="1.96" height="1.0" color="#1A0B00" opacity="0.9"></a-plane>
 
-            <a-box position="-1.2 0.65 0" width="0.9" height="0.08" depth="0.08" color="#DA1884"
-                   animation="property: position; from: -1.6 0.65 0; to: 1.6 0.65 0; loop: true; dur: 900; easing: linear"></a-box>
-            <a-box position="1.2 -0.65 0" width="0.9" height="0.08" depth="0.08" color="#FF671F"
-                   animation="property: position; from: 1.6 -0.65 0; to: -1.6 -0.65 0; loop: true; dur: 900; easing: linear"></a-box>
+            <a-box position="-0.6 0.72 0" width="0.65" height="0.07" depth="0.07" color="#DA1884"
+                   animation="property: position; from: -0.9 0.72 0; to: 0.9 0.72 0; loop: true; dur: 900; easing: linear"></a-box>
+            <a-box position="0.6 -0.72 0" width="0.65" height="0.07" depth="0.07" color="#FF671F"
+                   animation="property: position; from: 0.9 -0.72 0; to: -0.9 -0.72 0; loop: true; dur: 900; easing: linear"></a-box>
 
             <!-- Main Text -->
-            <a-text value="RUNNING STRAIGHT TO DUNKIN" 
+            <a-text value="RUNNING STRAIGHT&#10;TO DUNKIN" 
                     align="center" 
                     color="#FF671F" 
-                    scale="1.4 1.4 1.4"
+                    scale="1.25 1.25 1.25"
                     side="double">
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="RUNNING STRAIGHT TO DUNKIN" 
+            <a-text value="RUNNING STRAIGHT&#10;TO DUNKIN" 
                     align="center" 
                     color="#FFFFFF" 
                     position="0 0 -0.03"
-                    scale="1.4 1.4 1.4"
+                    scale="1.25 1.25 1.25"
                     side="double">
             </a-text>
 
@@ -48,11 +48,11 @@
 
       </a-marker>
 
-     <!-- Your custom marker -->
+      <!-- Your custom marker -->
       <a-marker type="pattern" url="assets/pattern-marker-2.patt">
         
-        <a-entity position="0 0.95 -0.95"
-                  scale="0.75 0.75 0.75"
+        <a-entity position="0 0.85 -0.85"
+                  scale="0.65 0.65 0.65"
                   animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
           <a-cylinder position="0 0 0" radius-top="0.32" radius-bottom="0.22" height="0.75" color="#5C2E14" opacity="0.92"></a-cylinder>
           <a-box position="-0.08 0.2 0.06" width="0.18" height="0.18" depth="0.18" rotation="20 35 10" color="#FFF5EB" opacity="0.85"></a-box>
@@ -62,29 +62,29 @@
         </a-entity>
 
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.45 0.2"
-                  animation__hop="property: position; from: 0 0.45 0.2; to: 0 0.75 0.2; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+        <a-entity position="0 0.45 0.25"
+                  animation__hop="property: position; from: 0 0.45 0.25; to: 0 0.75 0.25; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
-            <a-plane position="0 0 -0.08" width="2.7" height="0.85" color="#DA1884"></a-plane>
-            <a-plane position="0 0 -0.06" width="2.55" height="0.7" color="#1A0010" opacity="0.9"></a-plane>
+            <a-plane position="0 0 -0.08" width="1.95" height="1.05" color="#DA1884"></a-plane>
+            <a-plane position="0 0 -0.06" width="1.82" height="0.92" color="#1A0010" opacity="0.9"></a-plane>
 
             <!-- Main Text -->
-            <a-text value="MOBILE ORDER READY" 
+            <a-text value="MOBILE ORDER&#10;READY" 
                     align="center" 
                     color="#DA1884" 
-                    scale="1.45 1.45 1.45"
+                    scale="1.3 1.3 1.3"
                     side="double">
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="MOBILE ORDER READY" 
+            <a-text value="MOBILE ORDER&#10;READY" 
                     align="center" 
                     color="#FFFFFF" 
                     position="0 0 -0.03"
-                    scale="1.45 1.45 1.45"
+                    scale="1.3 1.3 1.3"
                     side="double">
             </a-text>
 
@@ -99,33 +99,33 @@
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
         <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.1 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.0 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
 
-            <a-ring position="0 0 -0.12" radius-inner="1.1" radius-outer="1.2" color="#DA1884" opacity="0.8"
-                    animation="property: scale; from: 0.7 0.7 0.7; to: 1.35 1.35 1.35; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
-            <a-ring position="0 0 -0.14" radius-inner="1.45" radius-outer="1.55" color="#FF671F" opacity="0.7"
-                    animation="property: scale; from: 1.25 1.25 1.25; to: 0.8 0.8 0.8; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
+            <a-ring position="0 0 -0.12" radius-inner="0.72" radius-outer="0.8" color="#DA1884" opacity="0.8"
+                    animation="property: scale; from: 0.75 0.75 0.75; to: 1.25 1.25 1.25; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
+            <a-ring position="0 0 -0.14" radius-inner="0.95" radius-outer="1.03" color="#FF671F" opacity="0.7"
+                    animation="property: scale; from: 1.2 1.2 1.2; to: 0.85 0.85 0.85; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
 
-            <a-plane position="0 0 -0.08" width="3.8" height="0.95" color="#FF671F"></a-plane>
-            <a-plane position="0 0 -0.06" width="3.65" height="0.8" color="#1A0B00" opacity="0.9"></a-plane>
+            <a-plane position="0 0 -0.08" width="2.2" height="1.15" color="#FF671F"></a-plane>
+            <a-plane position="0 0 -0.06" width="2.06" height="1.0" color="#1A0B00" opacity="0.9"></a-plane>
             
             <!-- Main Text -->
-            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
+            <a-text value="TALKING LIKE WE&#10;DONT HAVE CLASS" 
                     align="center" 
                     color="#FF671F" 
-                    scale="1.35 1.35 1.35"
+                    scale="1.2 1.2 1.2"
                     side="double">
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
+            <a-text value="TALKING LIKE WE&#10;DONT HAVE CLASS" 
                     align="center" 
                     color="#FFFFFF" 
                     position="0 0 -0.03"
-                    scale="1.35 1.35 1.35"
+                    scale="1.2 1.2 1.2"
                     side="double">
             </a-text>
 
