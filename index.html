@@ -12,25 +12,33 @@
         
         <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
         <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.1 0; dir: alternate; loop: true; dur: 1100; easing: easeInOutSine">
           
           <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
           <a-entity rotation="-90 0 0">
             
+            <a-plane position="0 0 -0.08" width="3.4" height="0.95" color="#FF671F"></a-plane>
+            <a-plane position="0 0 -0.06" width="3.25" height="0.8" color="#1A0B00" opacity="0.9"></a-plane>
+
+            <a-box position="-1.2 0.65 0" width="0.9" height="0.08" depth="0.08" color="#DA1884"
+                   animation="property: position; from: -1.6 0.65 0; to: 1.6 0.65 0; loop: true; dur: 900; easing: linear"></a-box>
+            <a-box position="1.2 -0.65 0" width="0.9" height="0.08" depth="0.08" color="#FF671F"
+                   animation="property: position; from: 1.6 -0.65 0; to: -1.6 -0.65 0; loop: true; dur: 900; easing: linear"></a-box>
+
             <!-- Main Text -->
             <a-text value="RUNNING STRAIGHT TO DUNKIN" 
                     align="center" 
                     color="#FF671F" 
-                    scale="1.5 1.5 1.5"
+                    scale="1.4 1.4 1.4"
                     side="double">
             </a-text>
 
             <!-- Shadow Text Layer for 3D depth -->
             <a-text value="RUNNING STRAIGHT TO DUNKIN" 
                     align="center" 
-                    color="#2B1100" 
-                    position="0 0 -0.05"
-                    scale="1.5 1.5 1.5"
+                    color="#FFFFFF" 
+                    position="0 0 -0.03"
+                    scale="1.4 1.4 1.4"
                     side="double">
             </a-text>
 
@@ -43,70 +51,7 @@
       <!-- Your custom marker -->
       <a-marker type="pattern" url="assets/pattern-marker-2.patt">
         
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <a-entity rotation="-90 0 0">
-            
-            <!-- Main Text -->
-            <a-text value="MOBILE ORDER READY" 
-                    align="center" 
-                    color="#DA1884" 
-                    scale="1.5 1.5 1.5"
-                    side="double">
-            </a-text>
-
-            <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="MOBILE ORDER READY" 
-                    align="center" 
-                    color="#2B0018" 
-                    position="0 0 -0.05"
-                    scale="1.5 1.5 1.5"
-                    side="double">
-            </a-text>
-
-          </a-entity>
-          
-        </a-entity>
-
-      </a-marker>
-
-      <!-- Your custom marker -->
-      <a-marker type="pattern" url="assets/pattern-marker-3.patt">
-        
-        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
-        <a-entity position="0 0.5 0"
-                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
-          
-          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
-          <a-entity rotation="-90 0 0">
-            
-            <!-- Main Text -->
-            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
-                    align="center" 
-                    color="#FF671F" 
-                    scale="1.5 1.5 1.5"
-                    side="double">
-            </a-text>
-
-            <!-- Shadow Text Layer for 3D depth -->
-            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
-                    align="center" 
-                    color="#2B1100" 
-                    position="0 0 -0.05"
-                    scale="1.5 1.5 1.5"
-                    side="double">
-            </a-text>
-
-          </a-entity>
-          
-        </a-entity>
-
-      </a-marker>
-
-      <a-entity camera></a-entity>
-    </a-scene>
-  </body>
-</html>
+        <a-entity position="0 1.35 0"
+                  animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
+          <a-cylinder position="0 0 0" radius-top="0.32" radius-bottom="0.22" height="0.75" color="#5C2E14" opacity="0.92"></a-cylinder>
+          <a-box position="-0.08 0.2 0.06" width="0.18" height
