@@ -54,4 +54,87 @@
         <a-entity position="0 1.35 0"
                   animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
           <a-cylinder position="0 0 0" radius-top="0.32" radius-bottom="0.22" height="0.75" color="#5C2E14" opacity="0.92"></a-cylinder>
-          <a-box position="-0.08 0.2 0.06" width="0.18" height
+          <a-box position="-0.08 0.2 0.06" width="0.18" height="0.18" depth="0.18" rotation="20 35 10" color="#FFF5EB" opacity="0.85"></a-box>
+          <a-box position="0.1 0.15 -0.05" width="0.18" height="0.18" depth="0.18" rotation="-15 10 30" color="#FFF5EB" opacity="0.85"></a-box>
+          <a-cylinder position="0 0.4 0" radius="0.34" height="0.06" color="#FFFFFF" opacity="0.9"></a-cylinder>
+          <a-cylinder position="0.06 0.65 0" rotation="0 0 -15" radius="0.035" height="0.65" color="#DA1884"></a-cylinder>
+        </a-entity>
+
+        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
+        <a-entity position="0 0.45 0"
+                  animation__hop="property: position; from: 0 0.45 0; to: 0 0.75 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+            
+            <a-plane position="0 0 -0.08" width="2.7" height="0.85" color="#DA1884"></a-plane>
+            <a-plane position="0 0 -0.06" width="2.55" height="0.7" color="#1A0010" opacity="0.9"></a-plane>
+
+            <!-- Main Text -->
+            <a-text value="MOBILE ORDER READY" 
+                    align="center" 
+                    color="#DA1884" 
+                    scale="1.45 1.45 1.45"
+                    side="double">
+            </a-text>
+
+            <!-- Shadow Text Layer for 3D depth -->
+            <a-text value="MOBILE ORDER READY" 
+                    align="center" 
+                    color="#FFFFFF" 
+                    position="0 0 -0.03"
+                    scale="1.45 1.45 1.45"
+                    side="double">
+            </a-text>
+
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <!-- Your custom marker -->
+      <a-marker type="pattern" url="assets/pattern-marker-3.patt">
+        
+        <!-- Parent Entity: Handles the spinning spin (Y-axis) and the hopping motion -->
+        <a-entity position="0 0.5 0"
+                  animation__hop="property: position; from: 0 0.5 0; to: 0 1.1 0; dir: alternate; loop: true; dur: 1200; easing: easeInOutSine">
+          
+          <!-- Child Entity: Tilts the text flat so it rotates horizontally like a rotor blade -->
+          <a-entity rotation="-90 0 0">
+
+            <a-ring position="0 0 -0.12" radius-inner="1.1" radius-outer="1.2" color="#DA1884" opacity="0.8"
+                    animation="property: scale; from: 0.7 0.7 0.7; to: 1.35 1.35 1.35; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
+            <a-ring position="0 0 -0.14" radius-inner="1.45" radius-outer="1.55" color="#FF671F" opacity="0.7"
+                    animation="property: scale; from: 1.25 1.25 1.25; to: 0.8 0.8 0.8; dir: alternate; loop: true; dur: 1100; easing: easeInOutQuad"></a-ring>
+
+            <a-plane position="0 0 -0.08" width="3.8" height="0.95" color="#FF671F"></a-plane>
+            <a-plane position="0 0 -0.06" width="3.65" height="0.8" color="#1A0B00" opacity="0.9"></a-plane>
+            
+            <!-- Main Text -->
+            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
+                    align="center" 
+                    color="#FF671F" 
+                    scale="1.35 1.35 1.35"
+                    side="double">
+            </a-text>
+
+            <!-- Shadow Text Layer for 3D depth -->
+            <a-text value="TALKING LIKE WE DONT HAVE CLASS" 
+                    align="center" 
+                    color="#FFFFFF" 
+                    position="0 0 -0.03"
+                    scale="1.35 1.35 1.35"
+                    side="double">
+            </a-text>
+
+          </a-entity>
+          
+        </a-entity>
+
+      </a-marker>
+
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
